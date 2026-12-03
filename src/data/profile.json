@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+    "title": "Khue Cao - UX/UI Designer",
+    "description": "I'm a UX/UI Designer in Edmonton who loves to explore new experiences, cultures, and human behaviors, and then use that curiosity to create intuitive and visually appealing user interfaces.",
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,40 +11,34 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
+    "personName": "Khue",
+    "jobTitle": "UX/UI Designer",
     "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
+    "location": "Edmonton",
+    "countryCode": "CA",
+    "nationality": "Vietnam",
+    "publisherName": "Khue",
     "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
+      "https://www.linkedin.com/in/khue-cao-0277b3345/",
+      "https://github.com/lamkhuecao"
     ]
   },
   "intro": {
     "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
+    "name": "Khue Cao",
+    "summary": "a UX/UI designer with strong focus on the user experience, interactive design and visual design",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/lamkhuecao"
       },
       {
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://www.linkedin.com/in/khue-cao-0277b3345/"
       }
     ],
     "supportLink": {
@@ -59,37 +53,33 @@
   },
   "about": {
     "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
+    "intro": "Hi, I'm Khue, a UX/UI Designer based in Edmonton.",
     "toolsIntro": "My primary tools of choice includes:",
     "tools": [
+      "Figma",
+      "TailwindCSS",
       "JavaScript",
       "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
+      "PHP",
+      "Affinity"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
+    "passion": "Before getting to know UX/UI, I used to be a Canva enthusiast, where I designed Instagram stories for fun. Beyond designing, I'm interested in learning about astrology, tarot and understanding the human psyche.",
+    "approach": "As a designer, I not only care about the visual appeal of the designs, but also the user experience behind them. So creating designs which are both approachable and aesthetically pleasing is my number 1 goal."
   },
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "lamkhuecaohoang@gmail.com",
+    "location": "Edmonton",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "https://www.linkedin.com/in/khue-cao-0277b3345/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        "url": "https://github.com/lamkhuecao"
       }
     ]
   },
