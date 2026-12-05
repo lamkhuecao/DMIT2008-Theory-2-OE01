@@ -1,6 +1,6 @@
 # Theory 2
 
-> Student Name: **YOUR_NAME**
+> Student Name: **Hoang Lam Khue Cao | Github: lamkhuecao**
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
